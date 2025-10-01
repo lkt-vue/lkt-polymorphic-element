@@ -1,6 +1,7 @@
 import { PolymorphicElementConfig } from "lkt-vue-kernel";
 import { Component } from "vue";
 declare const _default: import("vue").DefineComponent<PolymorphicElementConfig, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {}, string, import("vue").PublicProps, Readonly<PolymorphicElementConfig> & Readonly<{}>, {
+    content: Array<PolymorphicElementConfig>;
     title: string;
     text: string;
     class: string;
