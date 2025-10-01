@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import {PolymorphicElementConfig} from "lkt-vue-kernel";
-import {Component, computed} from "vue";
+import {Component} from "vue";
 
 const props = withDefaults(defineProps<PolymorphicElementConfig>(), {
     tag: 'div',
@@ -12,18 +12,14 @@ const props = withDefaults(defineProps<PolymorphicElementConfig>(), {
         modelValue: {}
     })
 });
-
-const computedClassName = computed(() => {
-    return props.class;
-})
 </script>
 
 
 <template>
     <component
         :is="tag"
-        :class="computedClassName"
-        v-bind="props"
+        :class="props.class"
+        v-bind="props.props"
         v-model="vModels.modelValue"
     />
 </template>

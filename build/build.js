@@ -1,5 +1,5 @@
-import { defineComponent as n, computed as m, createBlock as s, openBlock as d, resolveDynamicComponent as u, mergeProps as c } from "vue";
-const p = /* @__PURE__ */ n({
+import { defineComponent as a, createBlock as n, openBlock as s, resolveDynamicComponent as m, mergeProps as d } from "vue";
+const u = /* @__PURE__ */ a({
   __name: "LktPolymorphicElement",
   props: {
     tag: { default: "div" },
@@ -12,17 +12,19 @@ const p = /* @__PURE__ */ n({
     }) }
   },
   setup(e) {
-    const l = e, o = m(() => l.class);
-    return (r, t) => (d(), s(u(e.tag), c({ class: o.value }, l, {
+    const l = e;
+    return (p, o) => (s(), n(m(e.tag), d({
+      class: l.class
+    }, l.props, {
       modelValue: e.vModels.modelValue,
-      "onUpdate:modelValue": t[0] || (t[0] = (a) => e.vModels.modelValue = a)
+      "onUpdate:modelValue": o[0] || (o[0] = (t) => e.vModels.modelValue = t)
     }), null, 16, ["class", "modelValue"]));
   }
-}), f = {
+}), r = {
   install: (e, l) => {
-    e.component("lkt-polymorphic-element", p);
+    e.component("lkt-polymorphic-element", u);
   }
 };
 export {
-  f as default
+  r as default
 };
