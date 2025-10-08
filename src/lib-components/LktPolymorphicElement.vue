@@ -48,6 +48,7 @@ const isTagWithModelValue = computed(() => {
         </template>
     </component>
     <component
+        v-else
         :is="tag"
         :class="props.class"
         v-bind="props.props"

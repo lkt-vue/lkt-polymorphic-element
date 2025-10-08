@@ -1,4 +1,4 @@
-import { defineComponent as g, computed as h, resolveComponent as y, createElementBlock as r, openBlock as l, Fragment as c, createBlock as a, createCommentVNode as u, resolveDynamicComponent as i, mergeProps as n, withCtx as k, renderList as f } from "vue";
+import { defineComponent as g, computed as y, resolveComponent as h, createBlock as a, openBlock as o, resolveDynamicComponent as u, mergeProps as n, withCtx as m, createElementBlock as d, createCommentVNode as k, Fragment as i, renderList as f } from "vue";
 const V = /* @__PURE__ */ g({
   __name: "LktPolymorphicElement",
   props: {
@@ -13,8 +13,8 @@ const V = /* @__PURE__ */ g({
     content: { default: () => [] }
   },
   setup(e) {
-    const o = e, p = h(() => {
-      switch (o.tag) {
+    const l = e, p = y(() => {
+      switch (l.tag) {
         case "lkt-accordion":
         case "lkt-carousel":
         case "lkt-field":
@@ -30,40 +30,38 @@ const V = /* @__PURE__ */ g({
       }
       return !1;
     });
-    return (v, m) => {
-      const d = y("lkt-polymorphic-element", !0);
-      return l(), r(c, null, [
-        p.value ? (l(), a(i(e.tag), n({
-          key: 0,
-          class: o.class
-        }, o.props, {
-          modelValue: e.vModels.modelValue,
-          "onUpdate:modelValue": m[0] || (m[0] = (t) => e.vModels.modelValue = t)
-        }), {
-          default: k(() => {
-            var t;
-            return [
-              ((t = e.content) == null ? void 0 : t.length) > 0 ? (l(!0), r(c, { key: 0 }, f(e.content, (s) => (l(), a(d, n({ ref_for: !0 }, s), null, 16))), 256)) : u("", !0)
-            ];
-          }),
-          _: 1
-        }, 16, ["class", "modelValue"])) : u("", !0),
-        (l(), a(i(e.tag), n({
-          class: o.class
-        }, o.props), {
-          default: k(() => {
-            var t;
-            return [
-              ((t = e.content) == null ? void 0 : t.length) > 0 ? (l(!0), r(c, { key: 0 }, f(e.content, (s) => (l(), a(d, n({ ref_for: !0 }, s), null, 16))), 256)) : u("", !0)
-            ];
-          }),
-          _: 1
-        }, 16, ["class"]))
-      ], 64);
+    return (v, c) => {
+      const r = h("lkt-polymorphic-element", !0);
+      return p.value ? (o(), a(u(e.tag), n({
+        key: 0,
+        class: l.class
+      }, l.props, {
+        modelValue: e.vModels.modelValue,
+        "onUpdate:modelValue": c[0] || (c[0] = (t) => e.vModels.modelValue = t)
+      }), {
+        default: m(() => {
+          var t;
+          return [
+            ((t = e.content) == null ? void 0 : t.length) > 0 ? (o(!0), d(i, { key: 0 }, f(e.content, (s) => (o(), a(r, n({ ref_for: !0 }, s), null, 16))), 256)) : k("", !0)
+          ];
+        }),
+        _: 1
+      }, 16, ["class", "modelValue"])) : (o(), a(u(e.tag), n({
+        key: 1,
+        class: l.class
+      }, l.props), {
+        default: m(() => {
+          var t;
+          return [
+            ((t = e.content) == null ? void 0 : t.length) > 0 ? (o(!0), d(i, { key: 0 }, f(e.content, (s) => (o(), a(r, n({ ref_for: !0 }, s), null, 16))), 256)) : k("", !0)
+          ];
+        }),
+        _: 1
+      }, 16, ["class"]));
     };
   }
 }), x = {
-  install: (e, o) => {
+  install: (e, l) => {
     e.component("lkt-polymorphic-element", V);
   }
 };
