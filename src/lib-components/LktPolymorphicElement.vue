@@ -43,6 +43,7 @@ const isTagWithModelValue = computed(() => {
         v-bind="props.props"
         v-model="vModels.modelValue.value"
     >
+        <template v-if="props.text">{{text}}</template>
         <template v-if="content?.length > 0">
             <lkt-polymorphic-element v-for="el in content" v-bind="el"/>
         </template>
@@ -54,6 +55,7 @@ const isTagWithModelValue = computed(() => {
         v-bind="props.props"
         v-model="vModels.modelValue"
     >
+        <template v-if="props.text">{{text}}</template>
         <template v-if="content?.length > 0">
             <lkt-polymorphic-element v-for="el in content" v-bind="el"/>
         </template>
@@ -64,6 +66,7 @@ const isTagWithModelValue = computed(() => {
         :class="props.class"
         v-bind="props.props"
     >
+        <template v-if="props.text">{{text}}</template>
         <template v-if="content?.length > 0">
             <lkt-polymorphic-element v-for="el in content" v-bind="el"/>
         </template>
